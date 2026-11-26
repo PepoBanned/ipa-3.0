@@ -110,7 +110,7 @@ struct KeyGateView: View {
             HStack(spacing: 10) {
                 Text("#")
                     .foregroundStyle(.white.opacity(0.35))
-                TextField("", text: $input, prompt: Text("XB-XXXX-XXXX-XXXX").foregroundStyle(.white.opacity(0.3)))
+                TextField("", text: $input, prompt: Text("XB-XXXX-XXXX-XXXX").foregroundColor(Color.white.opacity(0.3)))
                     .textInputAutocapitalization(.characters)
                     .autocorrectionDisabled()
                     .font(.body.monospaced())
